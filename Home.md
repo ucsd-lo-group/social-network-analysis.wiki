@@ -1,7 +1,7 @@
 # Welcome to the Social Network Analysis Project Wiki!
 Prerequisites needed before running the scripts
 * MATLAB 2016b or later (MATLAB files must be placed in your MATLAB Working Directory)
-* R base 3.4.2
+* R base 3.2.3
 * R IDE (Recommended) such as RStudio
 * igraph library package (use install.packages('igraph'))
 * Edge lists in 2 columns (source to destination, first row is a header)
